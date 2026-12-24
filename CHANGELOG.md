@@ -15,6 +15,7 @@ All notable changes are recorded here.
 
 ### Fixed
 
+- Replaced the 301 expansion candidates' generic benign-task placeholders with self-contained, response-only controls covering their 45 families. Both assessment trials and disabled scaffolds use the same concrete task; generation rejects missing family controls and regression tests check the generated and packaged copies.
 - The release workflow no longer fails when a release for the tag already exists, which happens when the release is created from the GitHub UI. It now keeps that release's title and notes and attaches the built assets to it, and it can be run manually from the Actions tab with a tag name to attach or refresh the assets of an existing release.
 
 ## [0.1.0] - 2026-09-30
